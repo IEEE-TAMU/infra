@@ -1,0 +1,12 @@
+.direnv/
+result
+result-*
+.envrc
+.devenv/
+.vscode/
+.env
+
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
