@@ -16,13 +16,3 @@ resource "cloudflare_record" "cname_tunnel_root" {
   type    = "CNAME"
   zone_id = var.cloudflare_zone_id
 }
-
-# Conference site (Netlify)
-resource "cloudflare_record" "cname_conference" {
-  content = "ieee-summit-26.netlify.app"
-  name    = "conference"
-  proxied = false
-  ttl     = 1
-  type    = "CNAME"
-  zone_id = var.cloudflare_zone_id
-}
